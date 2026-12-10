@@ -35,7 +35,7 @@ Additional investment consists of $275 emergency purchases, $2,520 new purchases
 
 ## Validation status
 
-The supplied workbook has been opened and saved in desktop Excel by the author. Structural inspection confirmed three Power Query connections, three charts, 19 worksheets, and no stored Excel error cells. The earlier formula-only V2 development report records 19 passing scenarios; those tests have not been independently repeated for this Import Edition. A controlled CSV change-and-refresh test, clean-machine portability check and native Excel 2021 validation remain pending.
+The supplied workbook has been opened and saved in desktop Excel by the author. Structural inspection confirmed three Power Query connections, three charts, 19 worksheets, and no stored Excel error cells. The earlier formula-only V2 development report records 19 passing scenarios; those tests have not been independently repeated for this Import Edition. The author reported a successful controlled CSV change-and-refresh test; the restored demonstration was inspected in the final saved file. Clean-machine portability and native Excel 2021 validation remain pending. See the [validation report](VALIDATION_REPORT.md).
 
 ## Usage overview
 
